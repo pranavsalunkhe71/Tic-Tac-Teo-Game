@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #C0E1D2;
+}
+
+.buttons {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0.1rem 0.1rem 1rem rgb(148, 138, 138);
+}
+
+.gamebuttons {
+    width: 21rem;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    height: 50vmin;
+
+}
+
+.btn {
+    width: 5rem;
+    height: 5rem;
+    font-size: 3em;
+    background-color: #F6F4E8;
+    color: #DC9B9B;
+}
+
+.perform {
+    display: flex;
+    width: 19rem;
+    height: 15vmin;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.reset {
+    width: 10rem;
+    height: 3rem;
+
+
+}
+
+.submit {
+    width: 10rem;
+    height: 3rem;
+
+
+}
+
+.printwinner {
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+}
+
+.hide{
+    display: none;
+}
+
+.printdraw{
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+
+}
